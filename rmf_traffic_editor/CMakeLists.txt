@@ -123,7 +123,7 @@ target_link_libraries(
   Qt5::Concurrent
   Qt5::Network
   proj
-  yaml-cpp
+  yaml-cpp::yaml-cpp
   rmf_utils::rmf_utils
   ${ament_index_cpp_LIBRARIES}
 )
